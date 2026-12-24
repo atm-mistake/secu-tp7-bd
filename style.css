@@ -77,3 +77,55 @@ th {
 .btn-consol {
 	background-color: #bb8b02;
 }
+
+/* Styles for add, update, and delete form pages */
+#form_container {
+	width: 380px;
+	margin: 24px auto;
+	border: 2px solid #222;
+	padding: 14px 20px;
+	font-family: Calibri, Arial, sans-serif;
+}
+
+#form_container label {
+	display: inline-block;
+	width: 75px;
+	font-weight: bold;
+}
+
+#form_container input {
+	width: 190px;
+	padding: 4px 6px;
+}
+
+#form_container form {
+	display: inline-block;
+	margin-right: 6px;
+}
+
+/* JSON output console container */
+#json_container {
+	width: 620px;
+	margin: 24px auto;
+	border: 2px solid #222;
+	padding: 14px 20px;
+	font-family: Calibri, Arial, sans-serif;
+	text-align: right;
+}
+
+#json_container pre {
+	text-align: left;
+	background-color: #f6f6f6;
+	border: 1px solid #ddd;
+	padding: 12px;
+	overflow-x: auto;
+}
+
+.btn-form {
+	background-color: #037dc0;
+	color: white;
+	font-weight: bold;
+	border: none;
+	padding: 8px 20px;
+	cursor: pointer;
+}
